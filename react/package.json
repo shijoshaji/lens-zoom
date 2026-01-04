@@ -1,0 +1,55 @@
+{
+    "name": "@jojovms/react-lens-zoom",
+    "version": "0.0.1",
+    "description": "Detailō: React wrapper for @jojovms/lens-zoom-core. Discover hidden details.",
+    "keywords": [
+        "react",
+        "detailo",
+        "lens-zoom",
+        "magnifier",
+        "image-zoom",
+        "hook",
+        "component",
+        "jojovms"
+    ],
+    "author": "Shijo Shaji (https://shijoshaji.in)",
+    "homepage": "https://shijoshaji.in",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/shijoshaji/lens-zoom.git",
+        "directory": "react"
+    },
+    "bugs": {
+        "url": "https://github.com/shijoshaji/lens-zoom/issues"
+    },
+    "license": "MIT",
+    "main": "dist/index.js",
+    "module": "dist/index.mjs",
+    "types": "dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite build --watch"
+    },
+    "peerDependencies": {
+        "react": ">=16.8.0",
+        "react-dom": ">=16.8.0"
+    },
+    "dependencies": {
+        "@jojovms/lens-zoom-core": "*"
+    },
+    "devDependencies": {
+        "@types/react": "^18.0.0",
+        "@types/react-dom": "^18.0.0",
+        "react": "^18.0.0",
+        "react-dom": "^18.0.0",
+        "typescript": "^5.0.0",
+        "vite": "^5.0.0",
+        "vite-plugin-dts": "^3.0.0"
+    },
+    "publishConfig": {
+        "access": "public"
+    }
+}

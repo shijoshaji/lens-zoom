@@ -1,0 +1,43 @@
+{
+    "name": "@jojovms/lens-zoom-core",
+    "version": "0.0.1",
+    "description": "Detailō: Discover hidden details. A lightweight magnifier lens effect for images.",
+    "keywords": [
+        "detailo",
+        "lens-zoom",
+        "magnifier",
+        "image-zoom",
+        "ui",
+        "framework",
+        "jojovms"
+    ],
+    "author": "Shijo Shaji (https://shijoshaji.in)",
+    "homepage": "https://shijoshaji.in",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/shijoshaji/lens-zoom.git",
+        "directory": "core"
+    },
+    "bugs": {
+        "url": "https://github.com/shijoshaji/lens-zoom/issues"
+    },
+    "license": "MIT",
+    "main": "dist/index.js",
+    "module": "dist/index.mjs",
+    "types": "dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite build --watch"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0",
+        "vite": "^5.0.0",
+        "vite-plugin-dts": "^3.0.0"
+    },
+    "publishConfig": {
+        "access": "public"
+    }
+}
